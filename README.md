@@ -43,10 +43,13 @@ I am a **Software & Data Engineer** based in Alexandria, Egypt, with hands-on ex
 
 ---
 
-## Recent Data Projects
+## Recent Data & Python Projects
 
 | Project | Description | Repository |
 | :--- | :--- | :---: |
+| **DEPI Mini Project 5 — Retail Sales & Profitability Analysis** | SQL analysis of the Central Superstore dataset, covering relational modeling, KPI reporting, discount impact, and profitability insights. Stack: `SQL`, `SQLite`, `Data Modeling`. | [Repo](https://github.com/Hany-Zamalkawy/DEPI-Mini-Project-5-SQL-Superstore-Analysis) |
+| **DEPI Mini Project 6 — Python Data Analysis & Visualization** | Exploratory analysis of the Auto MPG dataset, including data cleaning, descriptive statistics, correlation analysis, visualizations, and recommendations. Stack: `Python`, `Pandas`, `NumPy`, `Matplotlib`. | [Repo](https://github.com/Hany-Zamalkawy/Python-Project-for-Data-Engineering-) |
+| **DEPI Mega Project — Video Sampling & Frame Extraction** | Google Colab notebook that inspects a long video, divides it into four quarters, and extracts midpoint frames with frame-number annotations. Stack: `Python`, `OpenCV`, `yt-dlp`, `Google Colab`. | [Repo](https://github.com/Hany-Zamalkawy/-DEPI_Python-Mega-project-Video-Sampling-Frame-Extraction) |
 | **Home Credit Default Risk** | Reproducible machine learning pipeline for the GCI competition, including validation and submission generation. | [Repo](https://github.com/Hany-Zamalkawy/GCI-world-2026-september-home-credit-risk-competition) |
 | **Home Credit Improved Submission** | Competition-ready prediction file with 61,500 scored test records. | [Repo](https://github.com/Hany-Zamalkawy/home-credit-risk-improved-submission) |
 | **Telecom Customer Churn Final Assignment** | Churn analysis, baseline risk model, and a measured customer-retention pilot proposal. | [Repo](https://github.com/Hany-Zamalkawy/GCI-World-2026-September-Home-Final-Assignment) |
@@ -66,6 +69,14 @@ I am a **Software & Data Engineer** based in Alexandria, Egypt, with hands-on ex
 ![SQLite](https://img.shields.io/badge/SQLite-0D1117?style=flat-square&logo=sqlite&logoColor=10B981)
 ![ETL](https://img.shields.io/badge/ETL_Pipelines-0D1117?style=flat-square&logo=apacheairflow&logoColor=10B981)
 ![OCR](https://img.shields.io/badge/Web_Scraping_&_OCR-0D1117?style=flat-square&logo=selenium&logoColor=10B981)
+
+**Analytics, Visualization & Computer Vision**
+
+![Matplotlib](https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square&logo=matplotlib&logoColor=10B981)
+![OpenCV](https://img.shields.io/badge/OpenCV-0D1117?style=flat-square&logo=opencv&logoColor=10B981)
+![Google Colab](https://img.shields.io/badge/Google_Colab-0D1117?style=flat-square&logo=googlecolab&logoColor=10B981)
+![Jupyter](https://img.shields.io/badge/Jupyter_Notebooks-0D1117?style=flat-square&logo=jupyter&logoColor=10B981)
+![EDA](https://img.shields.io/badge/Exploratory_Data_Analysis-0D1117?style=flat-square&logo=pandas&logoColor=10B981)
 
 **Backend, AI & Automation**
 
